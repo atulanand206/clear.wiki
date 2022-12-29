@@ -1,0 +1,27 @@
+1. User Onboarding
+    1. Scan QR Code to get the link.
+    2. Choose Building - Default Scaler HSR.
+    3. Choose Room - Only show beds which are vacant.
+    4. Enter Profile Details - Username, Name, PhoneNumber.
+    5. Disclaimer - Here's your chance to free yourself from the hassle of Washing Machine updates in the community group. Residents can mark washing machines as busy when they are using and get targeted notifications on what's going on with it. Use it to mimic reality and not create havoc. 
+
+2. Building Dial
+    1. Show the list of residents to other residents. Info conveyed - Floor, Room, Bed.
+    2. Bed info to show - Resident Name, PhoneNumber (PII).
+    3. PhoneNumber can be clicked to call the Bed Resident.
+    4. Admins to have the ability of assign bed to user and revoke user from bed.
+    3. Admins to see the current resident and modification panel separately.
+
+3. Machine Panel
+    1. Show the machine icons and names
+    2. Start using machine.
+    3. Washing complete.
+    4. Stop using machine.
+    5. Send alerts to resident.
+
+4. Notifications
+    1. Your clothes started washing at xx:xx xm. Remember to check on it timely.
+    2. x hours since you started washing clothes. Check if the machine's done. - x can be 2, 4, 6, 8, ...
+    3. Someone has marked that your clothes are washed. Please vacate and allow others to use the machine.
+    4. It has been x hours since your clothes were washed. Please remove them at the earliest.
+    5. Your clothes finished washing at xx:xx xm. Thanks for allowing Dhobi to make it easier.
