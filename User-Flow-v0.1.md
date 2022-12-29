@@ -4,19 +4,25 @@
     3. Choose Room - Only show beds which are vacant.
     4. Enter Profile Details - Username, Name, PhoneNumber.
     5. Disclaimer - Here's your chance to free yourself from the hassle of Washing Machine updates in the community group. Residents can mark washing machines as busy when they are using and get targeted notifications on what's going on with it. Use it to mimic reality and not create havoc. 
+    6. Alert - Welcome onboard to <building name>.
 
 2. Building Dial
     1. Show the list of residents to other residents. Info conveyed - Floor, Room, Bed.
     2. Bed info to show - Resident Name, PhoneNumber (PII).
     3. PhoneNumber can be clicked to call the Bed Resident.
     4. Admins to have the ability of assign bed to user and revoke user from bed.
-    3. Admins to see the current resident and modification panel separately.
+        1. Alert - User assigned to Bed. (RoomNo - BedNo)
+        2. Alert - User removed from Bed.
+    5. Admins to see the current resident and modification panel separately.
 
 3. Machine Panel
     1. Show the machine icons and names
     2. Start using machine.
+        1. Alert - Machine <MachineNo> now in use.
     3. Washing complete.
+        1. Alert - Machine <MachineNo> not running but in use.
     4. Stop using machine.
+        1. Alert - Machine <MachineNo> not in use.
     5. Send alerts to resident.
 
 4. Notifications
